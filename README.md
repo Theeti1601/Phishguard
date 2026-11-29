@@ -1,0 +1,1 @@
+**Phishing Detection Device** is an Android-based cybersecurity application that identifies potentially malicious and legitimate URLs using URL feature extraction and machine-learning techniques. It analyzes suspicious URL characteristics and displays detection results to help users avoid phishing attacks, protect sensitive information, and ensure safer internet browsing.
